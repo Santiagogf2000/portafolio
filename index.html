@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santiago Guerrero · Portafolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  portafolio que vende: directo, seguro, de oficio
+   IDEA   el mismo sitio que Santiago armó en Canva, ahora con enlaces y videos que sí funcionan
+   PICTURE mosaico enmarcado en azul noche con fotos reales de Casa Blanca, Joyería y SportLife
+   COLOUR crema #F3EFE8, azul noche #111C2D, rojo #E2372B; amarillo #F2B330 solo como etiqueta en Muestras
+   TYPE   Anton en mayúsculas para títulos, Montserrat para texto
+   LAYOUT nav, héroe en dos columnas, servicios en cuadrícula, trabajos en tarjetas, muestras en banda oscura, formación, contacto rojo, pie */
+:root{color-scheme:light;--bg:#F3EFE8;--ink:#111C2D;--mut:#5b6170;--r:#E2372B;--y:#F2B330;--ln:#e1dcd2;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,68px)}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+.band{padding:clamp(48px,7vw,110px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.kick{font-size:13px;font-weight:700;color:var(--r)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 24px;font:700 15px Montserrat,sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:none;cursor:pointer;transition:transform .15s}
+.btn.p{background:var(--r);border-color:var(--r);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+nav .in{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:14px max(5vw,16px);max-width:1320px}
+.logo{font-family:Anton,sans-serif;font-size:24px;text-decoration:none}
+.logo b{color:var(--r);font-weight:400}
+.links{display:flex;gap:24px;margin-left:auto;font-size:13px;font-weight:700;text-transform:uppercase}
+.links a{text-decoration:none;padding:8px 0}.links a:hover{color:var(--r)}
+nav .btn{min-height:44px;padding:0 18px;font-size:13px;text-transform:uppercase}
+@media(max-width:860px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="in">
+  <a class="logo" href="#inicio">Santiago <b>Guerrero</b></a>
+  <div class="links"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#muestras">Muestras</a><a href="#screations">SCreations</a><a href="#ia">Capacitación IA</a></div>
+  <a class="btn" href="#contacto">Contacto</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.loc{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.loc::before{content:"";width:34px;height:2px;background:var(--r)}
+.hero h1{font-size:clamp(52px,7.4vw,104px);margin:22px 0 26px;line-height:.98}
+.hero .lead{font-size:18px;max-width:46ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.mos{background:var(--ink);padding:8px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;aspect-ratio:4/5;position:relative}
+.mos a{position:relative;overflow:hidden;display:block}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mos a:hover img{transform:scale(1.04)}
+.mos .t{grid-row:span 2}
+.mos .cap{position:absolute;left:calc(50% + 4px);right:8px;bottom:8px;padding:48px 18px 18px;background:linear-gradient(transparent,rgba(17,28,45,.92));color:#fff;pointer-events:none}
+.mos .cap span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--y)}
+.mos .cap strong{display:block;font:400 clamp(20px,2.2vw,28px)/1.05 Anton,sans-serif;text-transform:uppercase;margin-top:4px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(40px,6vw,72px);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.figs div{padding:22px 24px 26px 0;font-weight:600;font-size:15px}
+.figs div+div{padding-left:24px;border-left:1px solid var(--ln)}
+.figs i{display:block;color:var(--r);font-style:normal;font-size:20px;margin-bottom:10px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.mos{aspect-ratio:1/1;max-width:560px}}
+@media(max-width:600px){.figs{grid-template-columns:minmax(0,1fr)}.figs div+div{padding-left:0;border-left:0;border-top:1px solid var(--ln)}}
+</style>
+<header class="band" id="inicio"><div class="in">
+  <div class="hero">
+    <div>
+      <p class="loc">Pasto, Colombia · Trabajo remoto</p>
+      <h1>Comunicador social. Mg. comunicación estratégica</h1>
+      <p class="lead">Documentales, video para YouTube, contenido para marcas y comunicación estratégica.</p>
+      <div class="cta"><a class="btn p" href="https://wa.me/573218570433" target="_blank" rel="noopener">Escríbeme por WhatsApp <span aria-hidden="true">↗</span></a><a class="btn" href="#trabajos">Ver trabajos <span aria-hidden="true">↘</span></a></div>
+    </div>
+    <div class="mos">
+      <a class="t" href="https://www.behance.net/gallery/226125697/Produccion-audiovisual-y-digital-para-CBH" target="_blank" rel="noopener" aria-label="Casa Blanca Hospedaje en Behance"><img src="img/cbh-portada.jpg" alt="Portada del portafolio de Casa Blanca Hospedaje con su logo" style="object-position:50% 50%"></a>
+      <a href="#v-del30" aria-label="Ver muestra del canal Del 30 al 1" style="background:#0e1420"><img src="img/del30-logo.jpg" alt="Logo del canal Del 30 al 1" style="object-fit:contain"></a>
+      <a href="https://www.behance.net/gallery/239584447/SportLife-Store-Pasto" target="_blank" rel="noopener" aria-label="SportLife Store en Behance"><img src="img/sportlife-pareja.jpg" alt="Pareja de modelos con ropa roja de SportLife Store" style="object-position:50% 20%"></a>
+      <div class="cap"><span>Portafolio personal</span><strong>Imagen · Video · Estrategia</strong></div>
+    </div>
+  </div>
+  <div class="figs">
+    <div><i>↗</i>+40 videos para Auto Masters España (3 canales de YouTube)</div>
+    <div><i>↗</i>Documentales de hasta 1 hora</div>
+    <div><i>↗</i>2 h 47 min, el documental más largo que he editado</div>
+  </div>
+</div></header>
+
+<style>
+.grid-bg{background-color:#ECE8E0;background-image:linear-gradient(rgba(17,28,45,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(17,28,45,.05) 1px,transparent 1px);background-size:28px 28px}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.s{background:var(--bg);border:1px solid var(--ln);border-radius:6px;padding:28px 26px 32px;display:flex;flex-direction:column}
+.s .n{font:400 30px Anton,sans-serif;color:var(--r)}
+.s h3{font-size:24px;margin:auto 0 12px;padding-top:36px}
+.s p{font-size:14px;color:var(--mut)}
+@media(max-width:860px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band grid-bg" id="servicios"><div class="in">
+  <div class="hd"><h2>Lo que hago</h2><span class="kick">01 / Servicios</span></div>
+  <div class="sv">
+    <article class="s"><span class="n">01</span><h3>Documentales y video para YouTube</h3><p>Edición y contenido audiovisual para formatos documentales y canales de YouTube.</p></article>
+    <article class="s"><span class="n">02</span><h3>Contenido para redes de marcas</h3><p>Contenido visual para redes de marcas, desde US$400.</p></article>
+    <article class="s"><span class="n">03</span><h3>Fotografía comercial</h3><p>Fotografía para catálogos, productos y comunicación visual.</p></article>
+    <article class="s"><span class="n">04</span><h3>Comunicación estratégica e interna</h3><p>Comunicación para proyectos y equipos desde una mirada estratégica.</p></article>
+    <article class="s"><span class="n">05</span><h3>Automatización de edición de video</h3><p>Procesos de edición con el método ACESP.</p></article>
+    <article class="s"><span class="n">06</span><h3>Capacitación en IA generativa</h3><p>Formación en inteligencia artificial generativa.</p></article>
+  </div>
+</div></section>
+
+<style>
+.wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.w{background:var(--card);border:1px solid var(--ln);border-radius:6px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.w:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(17,28,45,.12)}
+.w .im{aspect-ratio:4/3;overflow:hidden;position:relative;background:#e9e5de}
+.w .im img{width:100%;height:100%;object-fit:cover}
+.w .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.w h3{font-size:22px}
+.w p{font-size:13px;color:var(--mut)}
+.w .go{margin-top:auto;padding-top:10px;font-size:13px;font-weight:700;color:var(--r)}
+.tile{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:400 clamp(56px,7vw,92px) Anton,sans-serif;overflow:hidden}
+.tile::after{content:"";position:absolute;width:140%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.25);left:30%;top:-40%}
+.tile.b{background:#2463C9}.tile.r{background:var(--r)}
+.tile.am{background:#f4f2ee;color:#3F5A99;font-family:Georgia,serif;font-size:clamp(60px,8vw,104px);gap:0;grid-auto-flow:column;column-gap:14px}
+.tile.am::after{display:none}
+.tile.am i{width:52px;height:100px;background:#1c1f26;border-radius:10px;border:4px solid #c9ccd2;display:grid;place-items:center}
+.tile.am i::before{content:"";border-left:16px solid var(--r);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.tile.am em{font-style:normal;color:#B49A6A}
+.tile.ps{background:#000}
+@media(max-width:860px){.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="trabajos"><div class="in">
+  <div class="hd"><h2>Trabajos</h2><span class="kick">02 / Selección</span></div>
+  <div class="wk" id="wk"></div>
+</div></section>
+
+<style>
+.dk{background:var(--ink);color:#fff}
+.dk .kick{color:var(--y)}
+.ms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
+.m{background:none;border:0;padding:0;color:inherit;text-align:left;cursor:pointer;font:inherit;display:flex;flex-direction:column;gap:14px}
+.m .pv{aspect-ratio:16/9;border-radius:4px;overflow:hidden;position:relative;background:#1d2a40}
+.m .pv img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.m:hover .pv img{transform:scale(1.04)}
+.m .pv::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(10,16,28,.55))}
+.pl{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:var(--r);z-index:1;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .2s}
+.pl::before{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.m:hover .pl{transform:scale(1.1)}
+.tg{position:absolute;left:14px;bottom:14px;z-index:1;background:rgba(17,28,45,.9);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:6px 10px}
+.du{position:absolute;right:14px;bottom:14px;z-index:1;font-size:13px;font-weight:700}
+.m h3{font-size:24px}
+.m small{display:block;font:500 14px Montserrat,sans-serif;color:#a8b0bf;text-transform:none;margin-top:4px}
+.more{margin-top:clamp(48px,6vw,72px);padding-top:32px;border-top:1px solid #2a3850}
+.more h3{font-size:28px;margin-bottom:22px}
+.mm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.mm .m h3{font-size:18px}.mm .pl{width:46px;height:46px;margin:-23px 0 0 -23px}.mm .pl::before{border-left-width:14px;border-top-width:9px;border-bottom-width:9px}
+@media(max-width:860px){.mm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ms{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;padding:0;background:#000;width:min(1100px,94vw);max-height:92vh;border-radius:6px;overflow:visible}
+dialog::backdrop{background:rgba(8,12,20,.86)}
+dialog video{display:block;width:100%;max-height:82vh;background:#000;border-radius:6px}
+.dh{position:absolute;left:0;right:0;bottom:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:10px;color:#fff}
+.dh strong{font:400 22px Anton,sans-serif;text-transform:uppercase}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer;flex:none}
+#gl{background:#0b111c;width:min(1200px,96vw)}
+.gs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:6px}
+.gs::-webkit-scrollbar{display:none}
+.gs img{flex:0 0 100%;width:100%;height:min(80vh,800px);object-fit:contain;scroll-snap-align:center;background:#0b111c}
+.gn{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
+.gp{left:10px}.gnx{right:10px}
+.gc{margin-left:auto;margin-right:12px;font-size:14px;font-weight:700}
+</style>
+<section class="band dk" id="muestras"><div class="in">
+  <div class="hd"><h2>Muestras en video</h2><span class="kick">03 / Video</span></div>
+  <div class="ms" id="ms"></div>
+  <div class="more"><h3>Más muestras</h3><div class="mm" id="mm"></div></div>
+</div></section>
+<dialog id="gl" aria-label="Galería Sesión de tenis"><div class="dh"><strong>Sesión de tenis</strong><span class="gc" id="gc"></span><button class="x" type="button" id="gx" aria-label="Cerrar galería">×</button></div><div class="gs" id="gs" tabindex="0"></div><button class="gn gp" type="button" id="gp" aria-label="Foto anterior">‹</button><button class="gn gnx" type="button" id="gnn" aria-label="Foto siguiente">›</button></dialog>
+<dialog id="dl" aria-label="Reproductor de video"><div class="dh"><strong id="dt"></strong><button class="x" type="button" id="dx" aria-label="Cerrar video">×</button></div><video id="dv" controls playsinline></video></dialog>
+
+<style>
+.ia{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ia img{width:100%;border-radius:6px;box-shadow:0 20px 40px rgba(17,28,45,.18)}
+.ia h2{margin:10px 0 18px}
+.ia .lead{color:var(--mut);max-width:50ch}
+.tb{margin-top:26px;border-radius:6px;overflow:hidden;border:1px solid var(--ln)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{background:var(--ink);color:#fff;text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding:16px}
+td{padding:14px 16px;border-top:1px solid var(--ln);background:#fff}
+tr:nth-child(even) td{background:#f7f4ef}
+td:last-child,th:last-child{white-space:nowrap}
+.ia .btn{margin-top:26px}
+@media(max-width:860px){.ia{grid-template-columns:minmax(0,1fr)}.ia img{max-width:440px}}
+@media(max-width:480px){table{font-size:13px}th,td{padding:12px 10px}}
+</style>
+<style>
+.sc{background:#07090f;color:#fff}
+.sc .kick{color:#ff4d5e}
+.sch{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:clamp(36px,5vw,60px)}
+.sch img{width:100%;border-radius:50%;box-shadow:0 0 0 1px #1d2433,0 20px 50px rgba(255,77,94,.18)}
+.sch h2{margin:8px 0 14px}
+.sch p{color:#aab3c5;max-width:62ch;font-size:17px}
+.sb{margin-top:clamp(40px,5vw,64px)}
+.sb>div:first-child{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.sb h3{font-size:clamp(24px,3vw,34px)}
+.sb small{display:block;font:500 15px Montserrat,sans-serif;color:#aab3c5;text-transform:none;margin-top:6px;max-width:60ch}
+.sb a.lk{font-size:13px;font-weight:700;color:#ff4d5e;text-decoration:none}
+.vg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vg .m .pv{aspect-ratio:9/16;background:#111725}
+.vg .m h3{font-size:17px}
+.vg.sq .m .pv{aspect-ratio:1/1}
+.vg.mx .m .pv{aspect-ratio:3/4}
+.ig{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
+.ig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;background:#111725}
+.ig.q img{aspect-ratio:1/1}
+.sc .m small{color:#8d97ab}
+@media(max-width:860px){.vg{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.sch{grid-template-columns:minmax(0,1fr)}.sch img{max-width:140px}.ig{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band sc" id="screations"><div class="in">
+  <div class="sch">
+    <img src="sc/logo.jpg" alt="Logo de SCreations">
+    <div><span class="kick">04 / Marca propia</span><h2>SCreations</h2><p>Mi estudio de contenido con inteligencia artificial. Aquí experimento y produzco series narrativas, mascotas digitales, animaciones e infografías, combinando guion, diseño, voz e imagen generada con IA.</p></div>
+  </div>
+
+  <div class="sb">
+    <div><h3>Crónicas de un desempleado<small>Serie narrativa en video vertical y carruseles: historias reales sobre buscar empleo en Colombia, con datos, personajes ilustrados y narración con IA.</small></h3><a class="lk" href="https://www.behance.net/gallery/254858109/Cronicas-de-un-desempleado" target="_blank" rel="noopener">Ver en Behance ↗</a></div>
+    <div class="vg" id="scv1"></div>
+    <div class="ig" aria-label="Carruseles de Crónicas de un desempleado">
+      <img src="sc/cr_s1.jpg" alt="Carrusel episodio 1" loading="lazy"><img src="sc/cr_s2.jpg" alt="Carrusel episodio 2" loading="lazy"><img src="sc/cr_s3.jpg" alt="Slide del episodio 2" loading="lazy"><img src="sc/cr_s4.jpg" alt="Slide del episodio 4" loading="lazy"><img src="sc/cr_s5.jpg" alt="Slide del episodio 4" loading="lazy">
+    </div>
+  </div>
+
+  <div class="sb">
+    <div><h3>El Gato de la IA<small>Mascota digital de la marca: diseño del personaje, hoja de expresiones y videos animados con herramientas de IA generativa.</small></h3></div>
+    <div class="vg sq" id="scv2"></div>
+    <div class="ig q"><img src="sc/gato_expr.jpg" alt="Hoja de expresiones del gato" loading="lazy"><img src="sc/gato_op1.jpg" alt="Propuesta 1 del personaje" loading="lazy"><img src="sc/gato_op2.jpg" alt="Propuesta 2 del personaje" loading="lazy"><img src="sc/info1.jpg" alt="Infografía IA en el mundo digital" loading="lazy" style="object-fit:contain;background:#2a1f8f"><img src="sc/info2.jpg" alt="Infografía IA, segunda parte" loading="lazy" style="object-fit:contain;background:#2a1f8f"></div>
+  </div>
+
+  <div class="sb">
+    <div><h3>Animación e identidad<small>Fotografías convertidas en animaciones con IA, colaboraciones y la animación del logo de SCreations.</small></h3></div>
+    <div class="vg mx" id="scv3"></div>
+  </div>
+</div></section>
+
+<section class="band" id="ia"><div class="in ia">
+  <a href="https://www.behance.net/gallery/254951679/Capacitacion-y-consultoria-sobre-IA-para-profesionales" target="_blank" rel="noopener" aria-label="Capacitación en IA en Behance"><img src="img/capacitacion.jpg" alt="Portada de la capacitación en IA generativa para profesionales"></a>
+  <div>
+    <span class="kick">05 / Formación</span>
+    <h2>Capacitación en IA generativa</h2>
+    <p class="lead">Capacitación profesional en IA generativa. Consulta el nivel que se ajuste a lo que buscas.</p>
+    <div class="tb"><table>
+      <thead><tr><th>Nivel</th><th>Duración</th><th>Precio por persona</th></tr></thead>
+      <tbody>
+        <tr><td>Principiante</td><td>2 h</td><td>$35.000</td></tr>
+        <tr><td>Intermedio</td><td>2,5 h</td><td>$45.000</td></tr>
+        <tr><td>Avanzado</td><td>3 h</td><td>$60.000</td></tr>
+        <tr><td>Paquete 3 niveles</td><td>3 niveles</td><td>$110.000</td></tr>
+        <tr><td>Plan corporativo</td><td>Grupo cerrado</td><td>desde $800.000</td></tr>
+      </tbody>
+    </table></div>
+    <a class="btn p" href="https://wa.me/573218570433?text=Hola%20Santiago%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20capacitaci%C3%B3n%20en%20IA" target="_blank" rel="noopener">Consultar capacitación <span aria-hidden="true">↘</span></a>
+  </div>
+</div></section>
+
+<style>
+.ct{background:var(--r);color:#fff}
+.ct .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.ct .kick{color:#fff;letter-spacing:.1em;text-transform:uppercase}
+.ct h2{font-size:clamp(56px,8vw,112px);line-height:.95;margin-top:16px}
+.ct ul{list-style:none;margin:0;padding:0}
+.ct li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.35);font-weight:600;overflow-wrap:anywhere}
+.ct li:first-child{font-weight:700;border-bottom-color:rgba(255,255,255,.6)}
+.ct li a{text-decoration:none}.ct li a:hover{text-decoration:underline}
+.ct .btn{margin-top:28px;background:#fff;border-color:#fff;color:var(--ink)}
+@media(max-width:760px){.ct .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:#c9cfda;font-size:13px}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer nav{position:static;background:none;border:0;backdrop-filter:none;display:flex;gap:18px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:600}footer a:hover{color:#fff}
+</style>
+<section class="band ct" id="contacto"><div class="in">
+  <div><span class="kick">06 / Hablemos</span><h2>Hagamos algo juntos.</h2></div>
+  <div>
+    <ul>
+      <li>¿Tienes un proyecto en mente? Escríbeme directamente.</li>
+      <li><a href="https://wa.me/573218570433" target="_blank" rel="noopener">+57 321 857 0433</a></li>
+      <li><a href="mailto:sguerrerofigueroa@gmail.com">sguerrerofigueroa@gmail.com</a></li>
+      <li><a href="https://www.behance.net/sguerrer" target="_blank" rel="noopener">behance.net/sguerrer</a></li>
+      <li>Pasto, Nariño, trabajo remoto</li>
+    </ul>
+    <a class="btn" href="https://wa.me/573218570433" target="_blank" rel="noopener">Escríbeme por WhatsApp <span aria-hidden="true">↗</span></a>
+  </div>
+</div></section>
+<footer class="band" style="padding-block:26px"><div class="in">
+  <span>© 2026 Santiago Guerrero Figueroa</span>
+  <nav aria-label="Pie de página"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#muestras">Muestras</a><a href="#screations">SCreations</a><a href="#ia">Capacitación IA</a><a href="#contacto">Contacto</a></nav>
+</div></footer>
+
+<script>
+{
+const BE='https://www.behance.net/gallery/';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// [título, descripción, imagen o tile, enlace, texto del enlace]
+const W=[
+ ['Auto Masters España','+40 videos, curiosidades, historia y terror','<div class="tile am">A<i></i><em>M</em></div>',BE+'233425177/Edicion-de-video-con-la-empresa-Auto-Masters-Espana','Ver en Behance'],
+ ['Empresas Americanas','Documentales de historia y marcas de hasta 1 hora','<div class="tile b">EA</div>','#v-empresas','Ver muestra en video'],
+ ['Del 30 al 1','Canal propio de cuentas regresivas con narración IA','<div class="tile r">30 → 1</div>','#v-del30','Ver muestra en video'],
+ ['Casa Blanca Hospedaje','Fotos, reels y portafolio digital de hotel','img/cbh.jpg',BE+'226125697/Produccion-audiovisual-y-digital-para-CBH','Ver en Behance'],
+ ['El Mago Soluciones','Gestión de redes y piezas gráficas','img/mago.jpg',BE+'226124861/Produccion-para-redes-sociales-de-El-Mago-Soluciones','Ver en Behance'],
+ ['Joyería','Campaña San Valentín','img/joyeria.jpg',BE+'226126227/Produccion-y-diseno-para-emprendimientos-de-Joyeria','Ver en Behance'],
+ ['MedicalTech Cali','Piezas y reel de invitación','img/medicaltech.jpg',BE+'225896679/Propuesta-MedicalTech-Cali','Ver en Behance'],
+ ['SportLife Store','Fotos de catálogo','img/sportlife.jpg',BE+'239584447/SportLife-Store-Pasto','Ver en Behance'],
+ ['Neuromedical sin dolor','Fotografía de profesionales','img/neuromedical.jpg',BE+'226126417/Neuromedical-sin-dolor','Ver en Behance'],
+ ['ParqueSoft Nariño','Cobertura de eventos de aprendizaje digital','<div class="tile ps"><img src="img/parquesoft.jpg" alt="Logo de ParqueSoft Nariño" style="object-fit:contain;padding:0 8%"></div>',BE+'239573255/ParqueSoft-Narino','Ver en Behance'],
+ ['Sesión de tenis','Fotografía deportiva para escuela de tenis','img/tenis/t01.jpg',BE+'259441433/Sesion-de-tenis-Fotografia-deportiva','Ver en Behance'],
+ ['Crónicas de un desempleado','Proyecto personal con IA','p/08_cronicas_ep1.jpg',BE+'254858109/Cronicas-de-un-desempleado','Ver en Behance']
+];
+document.getElementById('wk').innerHTML=W.map(w=>{
+  const ext=w[3].startsWith('http');
+  const im=w[2].startsWith('<')?w[2]:`<img src="${w[2]}" alt="${esc(w[0])}" loading="lazy" style="object-position:50% 25%">`;
+  return `<a class="w" href="${w[3]}"${ext?' target="_blank" rel="noopener"':''}><div class="im">${im}</div><div class="tx"><h3>${esc(w[0])}</h3><p>${esc(w[1])}</p><span class="go">${w[4]} ${ext?'↗':'↘'}</span></div></a>`}).join('');
+
+// [id, título, subtítulo, video, póster, duración]
+const M=[
+ ['v-empresas','Empresas Americanas','Compilado de varios documentales del canal','c/empresas_americanas.mp4','p/20_empresas_video31.jpg','4:40'],
+ ['v-del30','Del 30 al 1','Compilado del canal propio','c/del_30_al_1.mp4','p/14_del30al1_video01.jpg','4:40'],
+ ['v-comida',"Comida en caída",'Compilado: Wendy’s, LEGO, Gillette y Pizza Hut','c/comida_en_caida.mp4','p/19_comida_wendys.jpg','4:27'],
+ ['v-datomia','Auto Masters (Datomía)','Compilado de explicativos animados','c/datomia.mp4','p/01_datomia_trastornos.jpg','4:40'],
+ ['v-religion','Religión para todos','Los rollos del mar Muerto','m/04_religion_rollos.mp4','p/04_religion_rollos.jpg',''],
+ ['v-gta','Gameplays GTA VI','Episodio 2','m/06_gta_vi_ep2.mp4','p/06_gta_vi_ep2.jpg',''],
+ ['v-medical','Reel MedicalTech Expo','Invitación a evento','m/07_medicaltech_reel.mp4','p/07_medicaltech_reel.jpg',''],
+ ['v-ferreteria','Anuncio para ferretería','Video publicitario','m/09_anuncio_ferreteria.mp4','p/09_anuncio_ferreteria.jpg','']
+];
+const X=[
+ ['Crónicas de un desempleado','Episodio 1','08_cronicas_ep1'],
+ ['San Valentín','Emprendimientos de joyería','11_sanvalentin_joyeros'],
+ ['Video de marketing','IMSA','10_imsa_marketing'],
+ ['Presentación web','Guía para emprendedores','12_video_pweb'],
+ ['POV: entrenamiento en la CIA','Video narrado','02_pov_cia'],
+ ['Videos satisfactorios','Compilado para YouTube','03_satisfactorios'],
+ ['Reencuentros con animales','Video narrado','13_reencuentro_animales'],
+ ['Religión para todos','Corte vertical','05_religion_vertical']
+];
+const card=(id,t,s,v,p,d)=>`<button class="m" type="button" ${id?`id="${id}"`:''} data-v="${v}" data-t="${esc(t)}"><div class="pv"><img src="${p}" alt="" loading="lazy"><span class="pl" aria-hidden="true"></span><span class="tg">Muestra de video</span>${d?`<span class="du">${d}</span>`:''}</div><h3>${esc(t)}<small>${esc(s)}</small></h3></button>`;
+document.getElementById('ms').innerHTML=M.map(m=>card(...m)).join('');
+document.getElementById('mm').innerHTML=X.map(x=>card('',x[0],x[1],`m/${x[2]}.mp4`,`p/${x[2]}.jpg`,'')).join('');
+
+const dl=document.getElementById('dl'),dv=document.getElementById('dv'),dt=document.getElementById('dt');
+function openV(b){dv.src=b.dataset.v;dt.textContent=b.dataset.t;try{dl.showModal()}catch(e){dl.setAttribute('open','')}const p=dv.play();if(p&&p.catch)p.catch(()=>{})}
+function closeV(){dv.pause();dv.removeAttribute('src');dv.load();if(dl.open)dl.close()}
+document.getElementById('muestras').addEventListener('click',e=>{const b=e.target.closest('.m');if(b)openV(b)});
+const SC1=[['Episodio 1','El inicio','sc/cronicas1.mp4','sc/p_cronicas1.jpg','2:40'],['Episodio 2','El sismo','sc/cronicas2.mp4','sc/p_cronicas2.jpg','2:27'],['Episodio 3','Aprender un idioma','sc/cronicas3.mp4','sc/p_cronicas3.jpg','2:19'],['Episodio 4','El currículum que nadie ve','sc/cronicas4.mp4','sc/p_cronicas4.jpg','2:03']];
+const SC2=[['El Gato de la IA','Contenido 1','sc/gato.mp4','sc/p_gato.jpg','0:10'],['Gato transformer','Video animado con IA','sc/gatorobot.mp4','sc/p_gatorobot.jpg','0:12']];
+const SC3=[['Colaboración 3','Fotos animadas con IA y música','sc/colab3.mp4','sc/p_colab3.jpg','0:26'],['Retrato animado','Foto a video con IA','sc/retrato_anim.mp4','sc/p_retrato.jpg','0:04'],['Logo SCreations','Animación de marca','sc/logo_anim.mp4','sc/p_logo.jpg','0:06']];
+const scc=a=>a.map(x=>card('',x[0],x[1],x[2],x[3],x[4])).join('');
+document.getElementById('scv1').innerHTML=scc(SC1);document.getElementById('scv2').innerHTML=scc(SC2);document.getElementById('scv3').innerHTML=scc(SC3);
+document.getElementById('screations').addEventListener('click',e=>{const b=e.target.closest('.m');if(b)openV(b)});
+document.getElementById('dx').addEventListener('click',closeV);
+dl.addEventListener('click',e=>{if(e.target===dl)closeV()});
+dl.addEventListener('cancel',e=>{e.preventDefault();closeV()});
+// tarjetas de Trabajos que apuntan a una muestra: abrir el video directamente
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#v-"]');if(!a)return;e.preventDefault();const b=document.getElementById(a.getAttribute('href').slice(1));if(b){b.scrollIntoView({behavior:'smooth',block:'center'});openV(b)}});
+const TN=14,gl=document.getElementById('gl'),gs=document.getElementById('gs'),gc=document.getElementById('gc');
+gs.innerHTML=Array.from({length:TN},(_,i)=>`<img src="img/tenis/t${String(i+1).padStart(2,'0')}.jpg" alt="Sesión de tenis, foto ${i+1} de ${TN}" loading="lazy">`).join('');
+const gi=()=>Math.round(gs.scrollLeft/gs.clientWidth);
+const gu=()=>{gc.textContent=(gi()+1)+' / '+TN};
+const gg=d=>{gs.scrollTo({left:(gi()+d)*gs.clientWidth,behavior:'smooth'})};
+gs.addEventListener('scroll',gu);
+document.getElementById('gp').addEventListener('click',()=>gg(-1));
+document.getElementById('gnn').addEventListener('click',()=>gg(1));
+gl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();gg(-1)}if(e.key==='ArrowRight'){e.preventDefault();gg(1)}});
+document.getElementById('gx').addEventListener('click',()=>gl.close());
+gl.addEventListener('click',e=>{if(e.target===gl)gl.close()});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#g-tenis"]');if(!a)return;e.preventDefault();try{gl.showModal()}catch(err){gl.setAttribute('open','')}gs.scrollLeft=0;gu();gs.focus()});
+}
+</script>
+</body>
+</html>
