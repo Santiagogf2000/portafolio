@@ -46,7 +46,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:13px;text-transform:uppercase}
 </style>
 <nav><div class="in">
   <a class="logo" href="#inicio">Santiago <b>Guerrero</b></a>
-  <div class="links"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#muestras">Muestras</a><a href="#screations">SCreations</a><a href="#ia">Capacitación IA</a></div>
+  <div class="links"><a href="#inicio">Inicio</a><a href="#presentacion">Video</a><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#muestras">Muestras</a><a href="#screations">SCreations</a><a href="#ia">Capacitación IA</a></div>
   <a class="btn" href="#contacto">Contacto</a>
 </div></nav>
 
@@ -104,6 +104,22 @@ nav .btn{min-height:44px;padding:0 18px;font-size:13px;text-transform:uppercase}
 @media(max-width:860px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.sv{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.pres{background:var(--ink);color:#fff;text-align:center}
+.pres .kick{color:var(--y)}
+.pres h2{margin:10px 0 12px}
+.pres p.l{color:#c9cfda;max-width:56ch;margin:0 auto 28px}
+.pv{position:relative;margin:0 auto;max-width:1100px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.pv video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+@media (max-width:700px),(orientation:portrait) and (max-width:900px){.pv{max-width:420px;aspect-ratio:9/16}}
+</style>
+<section class="band pres" id="presentacion"><div class="in">
+  <span class="kick">00 / Presentación</span>
+  <h2>Mi trabajo en un minuto</h2>
+  <p class="l">Un recorrido rápido por lo que hago: documentales, contenido para marcas, fotografía, SCreations y capacitación en IA.</p>
+  <div class="pv"><video id="pvid" controls playsinline preload="metadata" aria-label="Video de presentación de Santiago Guerrero"></video></div>
+</div></section>
+
 <section class="band grid-bg" id="servicios"><div class="in">
   <div class="hd"><h2>Lo que hago</h2><span class="kick">01 / Servicios</span></div>
   <div class="sv">
@@ -365,6 +381,10 @@ const SC3=[['Colaboración 3','Fotos animadas con IA y música','sc/colab3.mp4',
 const scc=a=>a.map(x=>card('',x[0],x[1],x[2],x[3],x[4])).join('');
 document.getElementById('scv1').innerHTML=scc(SC1);document.getElementById('scv2').innerHTML=scc(SC2);document.getElementById('scv3').innerHTML=scc(SC3);
 document.getElementById('screations').addEventListener('click',e=>{const b=e.target.closest('.m');if(b)openV(b)});
+// video de presentación: horizontal en PC, vertical en celular
+{const v=document.getElementById('pvid'),mq=matchMedia('(max-width:700px),(orientation:portrait) and (max-width:900px)');
+const setV=()=>{const m=mq.matches,src=m?'vid/presentacion_9x16.mp4':'vid/presentacion_16x9.mp4';if(v.dataset.src===src)return;const t=v.currentTime||0,pl=!v.paused;v.dataset.src=src;v.poster=m?'vid/poster_9x16.jpg':'vid/poster_16x9.jpg';v.src=src;if(t){v.addEventListener('loadedmetadata',()=>{v.currentTime=t;if(pl)v.play().catch(()=>{})},{once:true})}};
+setV();(mq.addEventListener?mq.addEventListener('change',setV):mq.addListener(setV));}
 document.getElementById('dx').addEventListener('click',closeV);
 dl.addEventListener('click',e=>{if(e.target===dl)closeV()});
 dl.addEventListener('cancel',e=>{e.preventDefault();closeV()});
